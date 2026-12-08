@@ -1,0 +1,12 @@
+//
+// Created by HP on 2026/12/3.
+//
+
+#ifndef FAAARKNIGHTS_FAA_ARK_LUA_BIND_OCR_H
+#define FAAARKNIGHTS_FAA_ARK_LUA_BIND_OCR_H
+#include <faa_common/faa_export.h>
+#include "faa_arknights_core/script/lua/faa_ark_lua.h"
+namespace faa::script::lua::bind {
+    void FAA_CPP_EXPORT bindOcrFunc (arknights::ms::FaaArknightsMs* cloud_ms, arknights::script::lua::FaaArknightsLua* lua);
+}
+#endif //FAAARKNIGHTS_FAA_ARK_LUA_BIND_OCR_H
